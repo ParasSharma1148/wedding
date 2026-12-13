@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubh Vivah | Naina Sharma &amp; Deepak Sharma — 10 March</title>
+  <meta
+    name="description"
+    content="Wedding Invitation of Naina Sharma & Deepak Sharma — 10 March. Join the Sharma families for Lagun (6 March), Haldi & Mehendi (8 March), Mandap (9 March), Wedding (10 March), and Bhegi Palake (11 March)."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <!-- Ambient Floating Ivory & Gold Petals Canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       ROYAL PALACE JHAROKHA — TAP THE DEEPAK LIGHT-UP GATE
+       ========================================================= -->
+  <div id="invitation-gate" class="invitation-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <button id="gate-lang-btn" class="lang-toggle-btn lang-toggle-btn--gate" type="button" aria-label="Switch language between English and Hindi">
+      <span class="lang-pill" data-lang-opt="en">EN</span>
+      <span class="lang-sep">/</span>
+      <span class="lang-pill" data-lang-opt="hi">हिंदी</span>
+    </button>
+
+    <div class="palace-stage">
+      <!-- Carved Jharokha Palace Arch (Twilight Unlit -> Warm Golden Lit) -->
+      <div class="palace-bg" aria-hidden="true"></div>
+      <div class="palace-warm-overlay" aria-hidden="true"></div>
+
+      <!-- Festive Hanging Marigold & Rose Toran Garland Across Arch -->
+      <svg class="palace-toran" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="marigold" cx="40%" cy="35%" r="60%">
+            <stop offset="0%" stop-color="#ffe57f"/>
+            <stop offset="55%" stop-color="#ff9800"/>
+            <stop offset="100%" stop-color="#b85d00"/>
+          </radialGradient>
+          <radialGradient id="crimsonRose" cx="40%" cy="35%" r="60%">
+            <stop offset="0%" stop-color="#ff6b7a"/>
+            <stop offset="65%" stop-color="#a8122b"/>
+            <stop offset="100%" stop-color="#4e0612"/>
+          </radialGradient>
+        </defs>
+        <path d="M 10,8 Q 150,72 300,22 Q 450,72 590,8" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.85"/>
+        <path d="M 40,14 Q 170,86 300,34 Q 430,86 560,14" fill="none" stroke="#fcf6ba" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.7"/>
+        <g>
+          <line x1="85" y1="26" x2="85" y2="74" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="85" cy="40" r="6" fill="url(#marigold)"/>
+          <circle cx="85" cy="54" r="6.5" fill="url(#marigold)"/>
+          <circle cx="85" cy="70" r="7" fill="url(#crimsonRose)"/>
+          <line x1="165" y1="42" x2="165" y2="96" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="165" cy="54" r="5.5" fill="url(#marigold)"/>
+          <circle cx="165" cy="68" r="6" fill="url(#marigold)"/>
+          <circle cx="165" cy="82" r="6" fill="url(#marigold)"/>
+          <circle cx="165" cy="96" r="7.5" fill="url(#crimsonRose)"/>
+          <line x1="235" y1="36" x2="235" y2="82" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="235" cy="48" r="5.5" fill="url(#marigold)"/>
+          <circle cx="235" cy="62" r="6" fill="url(#marigold)"/>
+          <circle cx="235" cy="78" r="7" fill="url(#crimsonRose)"/>
+          <line x1="300" y1="24" x2="300" y2="68" stroke="#d4af37" stroke-width="1.4"/>
+          <circle cx="300" cy="36" r="6.5" fill="url(#marigold)"/>
+          <circle cx="300" cy="50" r="7" fill="url(#marigold)"/>
+          <circle cx="300" cy="66" r="8" fill="url(#crimsonRose)"/>
+          <line x1="365" y1="36" x2="365" y2="82" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="365" cy="48" r="5.5" fill="url(#marigold)"/>
+          <circle cx="365" cy="62" r="6" fill="url(#marigold)"/>
+          <circle cx="365" cy="78" r="7" fill="url(#crimsonRose)"/>
+          <line x1="435" y1="42" x2="435" y2="96" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="435" cy="54" r="5.5" fill="url(#marigold)"/>
+          <circle cx="435" cy="68" r="6" fill="url(#marigold)"/>
+          <circle cx="435" cy="82" r="6" fill="url(#marigold)"/>
+          <circle cx="435" cy="96" r="7.5" fill="url(#crimsonRose)"/>
+          <line x1="515" y1="26" x2="515" y2="74" stroke="#d4af37" stroke-width="1.2"/>
+          <circle cx="515" cy="40" r="6" fill="url(#marigold)"/>
+          <circle cx="515" cy="54" r="6.5" fill="url(#marigold)"/>
+          <circle cx="515" cy="70" r="7" fill="url(#crimsonRose)"/>
+        </g>
+      </svg>
+
+      <!-- Flanking Hanging Brass Diya Lanterns -->
+      <div class="palace-lantern palace-lantern--left" aria-hidden="true">
+        <span class="lantern-chain"></span>
+        <span class="lantern-body"><span class="lantern-glow"></span></span>
+      </div>
+      <div class="palace-lantern palace-lantern--right" aria-hidden="true">
+        <span class="lantern-chain"></span>
+        <span class="lantern-body"><span class="lantern-glow"></span></span>
+      </div>
+
+      <!-- Top Header Above Scalloped Arch -->
+      <div class="palace-header">
+        <p class="palace-invited" data-i18n="palace_invited">You're invited</p>
+        <p class="palace-tagline" data-i18n="palace_tagline">TO A ROYAL WEDDING IN AGRA</p>
+      </div>
+
+      <!-- Cascading Palace Lights (Pillars, Arch, Wings & Dome — Ignite After Tapping Deepak) -->
+      <div class="palace-lights" aria-hidden="true">
+        <!-- Mobile & Central Pillar Lights (bottom-up cascade) -->
+        <span class="p-bulb p-bulb--mobile" style="left:14%; top:76%; --d:0.10s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:14%; top:64%; --d:0.20s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:14%; top:52%; --d:0.30s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:14%; top:40%; --d:0.40s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:14%; top:76%; --d:0.12s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:14%; top:64%; --d:0.22s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:14%; top:52%; --d:0.32s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:14%; top:40%; --d:0.42s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:24%; top:47%; --d:0.48s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:24%; top:47%; --d:0.50s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:34%; top:40%; --d:0.56s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:34%; top:40%; --d:0.58s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:50%; top:37%; --d:0.64s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:18%; top:24%; --d:0.70s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:18%; top:24%; --d:0.72s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:32%; top:16%; --d:0.78s"></span>
+        <span class="p-bulb p-bulb--mobile" style="right:32%; top:16%; --d:0.80s"></span>
+        <span class="p-bulb p-bulb--mobile" style="left:50%; top:12%; --d:0.86s"></span>
+        <span class="p-bulb p-bulb--mobile p-bulb--star" style="left:26%; top:8%; --d:0.92s"></span>
+        <span class="p-bulb p-bulb--mobile p-bulb--star" style="right:26%; top:8%; --d:0.94s"></span>
+        <span class="p-bulb p-bulb--mobile p-bulb--star" style="left:10%; top:31%; --d:0.98s"></span>
+        <span class="p-bulb p-bulb--mobile p-bulb--star" style="right:10%; top:31%; --d:1.00s"></span>
+
+        <!-- Desktop Widescreen Wing & Central Pillar Cascade -->
+        <span class="p-bulb p-bulb--wing" style="left:33.5%; top:77%; --d:0.08s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:33.5%; top:64%; --d:0.18s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:33.5%; top:51%; --d:0.28s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:33.5%; top:39%; --d:0.38s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:33.5%; top:77%; --d:0.10s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:33.5%; top:64%; --d:0.20s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:33.5%; top:51%; --d:0.30s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:33.5%; top:39%; --d:0.40s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:13%; top:76%; --d:0.22s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:13%; top:58%; --d:0.34s"></span>
+        <span class="p-bulb p-bulb--wing" style="left:13%; top:40%; --d:0.46s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:13%; top:76%; --d:0.24s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:13%; top:58%; --d:0.36s"></span>
+        <span class="p-bulb p-bulb--wing" style="right:13%; top:40%; --d:0.48s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="left:23%; top:24%; --d:0.56s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="right:23%; top:24%; --d:0.58s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="left:41%; top:34%; --d:0.64s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="right:41%; top:34%; --d:0.66s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="left:50%; top:12%; --d:0.74s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="left:36%; top:10%; --d:0.80s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="right:36%; top:10%; --d:0.82s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="left:8%; top:16%; --d:0.88s"></span>
+        <span class="p-bulb p-bulb--wing p-bulb--star" style="right:8%; top:16%; --d:0.90s"></span>
+      </div>
+
+      <!-- Couple Welcome Message Glowing Inside the Lit Arch -->
+      <div class="arch-welcome-reveal" id="arch-welcome">
+        <p class="arch-welcome-kicker" data-i18n="palace_welcome">Welcome to the wedding of</p>
+        <h1 id="gate-title" class="arch-couple-names">
+          <span data-i18n="bride_first">Naina</span>
+          <em data-i18n="amp_word">&amp;</em>
+          <span data-i18n="groom_first">Deepak</span>
+        </h1>
+        <div class="arch-ornament" aria-hidden="true">❦ &nbsp; ✦ &nbsp; ❦</div>
+        <p class="arch-date-line" data-i18n="palace_date_place">10 MARCH • LAAJ GARDEN, AGRA</p>
+        <button type="button" id="enter-invite-btn" class="arch-enter-btn" data-i18n="enter_invitation">
+          Open Invitation &rarr;
+        </button>
+      </div>
+
+      <!-- Interactive Brass Deepak (Oil Lamp) Sitting on the White Marble Sill -->
+      <div class="deepak-sill-wrap">
+        <button id="open-invitation-btn" class="deepak-btn" type="button" aria-label="Tap to light the Deepak and open wedding invitation">
+          <span class="deepak-glow-pool" aria-hidden="true"></span>
+          <span class="wick-hint-ring" aria-hidden="true"></span>
+
+          <!-- Animated Multi-Layer Flame (Ignites on Tap) -->
+          <span class="deepak-flame" aria-hidden="true">
+            <span class="flame-aura"></span>
+            <span class="flame-outer"></span>
+            <span class="flame-inner"></span>
+          </span>
+
+          <!-- Detailed 3D-Shaded Brass Pedestal Deepak SVG -->
+          <svg viewBox="0 0 120 96" class="deepak-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="brassBowl" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f3d692" />
+                <stop offset="42%" stop-color="#b98643" />
+                <stop offset="100%" stop-color="#5a3915" />
+              </linearGradient>
+              <linearGradient id="brassBase" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#6b451c" />
+                <stop offset="50%" stop-color="#dfb874" />
+                <stop offset="100%" stop-color="#533312" />
+              </linearGradient>
+            </defs>
+            <!-- Soft marble shadow -->
+            <ellipse cx="60" cy="89" rx="28" ry="5" fill="rgba(0,0,0,0.45)" />
+            <!-- Pedestal Base -->
+            <path d="M38 87 Q60 91 82 87 L74 79 L46 79 Z" fill="url(#brassBase)" />
+            <path d="M51 79 Q60 66 53 56 L67 56 Q60 66 69 79 Z" fill="url(#brassBase)" />
+            <!-- Oil Bowl -->
+            <path d="M26 42 Q60 68 94 42 Q80 56 60 58 Q40 56 26 42 Z" fill="url(#brassBowl)" />
+            <ellipse cx="60" cy="42" rx="34" ry="8" fill="#4f3112" stroke="#e4c07a" stroke-width="1.4" />
+            <!-- Oil surface inside bowl -->
+            <ellipse cx="60" cy="43" rx="27" ry="5" fill="#7a4c17" opacity="0.8" />
+            <!-- Cotton Wick extending toward the right spout -->
+            <path d="M74 43 Q86 38 96 42 Q102 44 105 42" fill="none" stroke="#f7f1e3" stroke-width="3.2" stroke-linecap="round" />
+            <circle cx="96" cy="41" r="2.6" fill="#fff7e2" />
+          </svg>
+        </button>
+        <p class="deepak-prompt" data-i18n="tap_light_lamp">Tap to light the lamp</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation (Desktop full nav / Mobile compact header) -->
+  <header class="top-nav" id="top-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">N <span>❤</span> D</a>
+      <span class="mobile-header-title" data-i18n="mobile_top_title">Naina &amp; Deepak • 10 March</span>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" data-i18n="nav_home">Home</a>
+        <a href="#couple" data-i18n="nav_couple_full">Bride &amp; Groom</a>
+        <a href="#events" data-i18n="nav_events">Events</a>
+        <a href="#venues" data-i18n="nav_venues">Venues</a>
+        <a href="#blessings" data-i18n="nav_blessings">Blessings</a>
+      </nav>
+      <button id="nav-lang-btn" class="lang-toggle-btn" type="button" aria-label="Switch language between English and Hindi">
+        <span class="lang-pill" data-lang-opt="en">EN</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-pill" data-lang-opt="hi">हिंदी</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <!-- Hanging Decorative Toran -->
+      <div class="toran-banner" aria-hidden="true">
+        <svg viewBox="0 0 1200 90" preserveAspectRatio="none" class="toran-svg">
+          <defs>
+            <linearGradient id="marigoldGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fcf6ba" />
+              <stop offset="100%" stop-color="#c4942b" />
+            </linearGradient>
+          </defs>
+          <path d="M0,8 Q150,66 300,8 Q450,66 600,8 Q750,66 900,8 Q1050,66 1200,8" fill="none" stroke="url(#marigoldGrad)" stroke-width="2.6" />
+          <g fill="url(#marigoldGrad)">
+            <circle cx="75" cy="28" r="8" /><circle cx="150" cy="37" r="10" /><circle cx="225" cy="28" r="8" />
+            <circle cx="375" cy="28" r="8" /><circle cx="450" cy="37" r="10" /><circle cx="525" cy="28" r="8" />
+            <circle cx="675" cy="28" r="8" /><circle cx="750" cy="37" r="10" /><circle cx="825" cy="28" r="8" />
+            <circle cx="975" cy="28" r="8" /><circle cx="1050" cy="37" r="10" /><circle cx="1125" cy="28" r="8" />
+          </g>
+          <g fill="#f5e1a4" stroke="#9e7614" stroke-width="1">
+            <path d="M145,49 L155,49 L158,64 L142,64 Z" /><circle cx="150" cy="67" r="2.8" />
+            <path d="M445,49 L455,49 L458,64 L442,64 Z" /><circle cx="450" cy="67" r="2.8" />
+            <path d="M745,49 L755,49 L758,64 L742,64 Z" /><circle cx="750" cy="67" r="2.8" />
+            <path d="M1045,49 L1055,49 L1058,64 L1042,64 Z" /><circle cx="1050" cy="67" r="2.8" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Rotating Background Mandala -->
+      <div class="hero-mandala-bg" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="spin-slow">
+          <circle cx="200" cy="200" r="185" fill="none" stroke="rgba(235,202,120,0.22)" stroke-width="1.5" stroke-dasharray="6 6" />
+          <circle cx="200" cy="200" r="155" fill="none" stroke="rgba(235,202,120,0.26)" stroke-width="1" />
+          <circle cx="200" cy="200" r="120" fill="none" stroke="rgba(235,202,120,0.2)" stroke-width="1.2" stroke-dasharray="3 5" />
+          <g stroke="rgba(235,202,120,0.25)" fill="none" stroke-width="1">
+            <polygon points="200,20 245,155 380,200 245,245 200,380 155,245 20,200 155,155" />
+            <polygon points="73,73 200,135 327,73 265,200 327,327 200,265 73,327 135,200" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-royal-frame reveal-up">
+          <div class="ganesh-crest">
+            <div class="divine-shrine">
+              <!-- Rotating Golden Lotus Sunburst Halo -->
+              <svg viewBox="0 0 240 240" class="divine-halo-svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="haloGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="rgba(252,246,186,0.55)" />
+                    <stop offset="60%" stop-color="rgba(212,175,55,0.18)" />
+                    <stop offset="100%" stop-color="transparent" />
+                  </radialGradient>
+                </defs>
+                <circle cx="120" cy="120" r="110" fill="url(#haloGlow)" />
+                <g stroke="rgba(252,246,186,0.45)" stroke-width="1.1" fill="none">
+                  <circle cx="120" cy="120" r="98" stroke-dasharray="3 5" />
+                  <polygon points="120,10 138,85 210,120 138,155 120,230 102,155 30,120 102,85" />
+                  <polygon points="42,42 120,84 198,42 156,120 198,198 120,156 42,198 84,120" />
+                </g>
+              </svg>
+
+              <!-- Swaying Brass Temple Lanterns Flanking the Arch -->
+              <svg viewBox="0 0 36 88" class="shrine-lantern shrine-lantern-left" aria-hidden="true">
+                <line x1="18" y1="0" x2="18" y2="28" stroke="#d4af37" stroke-width="1.6" />
+                <path d="M10 28h16l3 8H7l3-8z" fill="#f3dc92" />
+                <rect x="9" y="36" width="18" height="24" rx="4" fill="rgba(255,214,102,0.28)" stroke="#d4af37" stroke-width="1.4" />
+                <ellipse cx="18" cy="49" rx="4" ry="7" fill="#fff2a8" />
+                <path d="M7 60h22l-5 8H12l-5-8z" fill="#c99b35" />
+                <circle cx="18" cy="72" r="2.5" fill="#f3dc92" />
+              </svg>
+
+              <div class="divine-portrait-frame">
+                <span class="portrait-shimmer" aria-hidden="true"></span>
+                <img
+                  src="images/radha-krishna.jpg"
+                  alt="Shri Radha Krishna Ji"
+                  class="divine-portrait-img"
+                />
+              </div>
+
+              <svg viewBox="0 0 36 88" class="shrine-lantern shrine-lantern-right" aria-hidden="true">
+                <line x1="18" y1="0" x2="18" y2="28" stroke="#d4af37" stroke-width="1.6" />
+                <path d="M10 28h16l3 8H7l3-8z" fill="#f3dc92" />
+                <rect x="9" y="36" width="18" height="24" rx="4" fill="rgba(255,214,102,0.28)" stroke="#d4af37" stroke-width="1.4" />
+                <ellipse cx="18" cy="49" rx="4" ry="7" fill="#fff2a8" />
+                <path d="M7 60h22l-5 8H12l-5-8z" fill="#c99b35" />
+                <circle cx="18" cy="72" r="2.5" fill="#f3dc92" />
+              </svg>
+            </div>
+            <p class="radhe-mantra" data-i18n="radha_krishna_caption">|| जय श्री राधे कृष्ण ||</p>
+            <p class="mantra-sanskrit">|| श्री गणेशाय नमः ||</p>
+            <p class="shloka-line">
+              मंगलम् भगवान विष्णुः मंगलम् गरुड़ध्वजः । मंगलम् पुण्डरीकाक्षः मंगलाय तनो हरिः ॥
+            </p>
+          </div>
+
+          <p class="invite-tag" data-i18n="invite_tag">Together with their families, joyfully invite you to celebrate the auspicious wedding of</p>
+
+          <div class="hero-names">
+            <h1 class="bride-name" data-i18n="bride_full">Naina Sharma</h1>
+            <div class="monogram-emblem" aria-hidden="true">
+              <span class="line"></span>
+              <span class="heart-ring" data-i18n="weds">Weds</span>
+              <span class="line"></span>
+            </div>
+            <h1 class="groom-name" data-i18n="groom_full">Deepak Sharma</h1>
+          </div>
+
+          <div class="wedding-date-pill">
+            <div class="pill-item">
+              <span class="pill-label" data-i18n="shubh_vivah">Shubh Vivah</span>
+              <strong class="pill-value date-highlight-badge" data-i18n="date_10_march">10 March</strong>
+            </div>
+            <span class="pill-divider" aria-hidden="true">✦</span>
+            <div class="pill-item">
+              <span class="pill-label" data-i18n="wedding_venue_label">Wedding Venue</span>
+              <strong class="pill-value" data-i18n="garden_short_loc">Laaj Garden • Tajganj, Agra</strong>
+            </div>
+          </div>
+
+          <!-- Highlighted All Ceremony Dates Strip -->
+          <div class="hero-dates-strip" aria-label="All Wedding Ceremony Dates">
+            <a href="#events" class="date-chip">
+              <span class="chip-date" data-i18n="date_6_march">6 March</span>
+              <span class="chip-event" data-i18n="ev_lagun_short">Lagun</span>
+            </a>
+            <a href="#events" class="date-chip">
+              <span class="chip-date" data-i18n="date_8_march">8 March</span>
+              <span class="chip-event" data-i18n="ev_haldi_short">Haldi &amp; Mehendi</span>
+            </a>
+            <a href="#events" class="date-chip">
+              <span class="chip-date" data-i18n="date_9_march">9 March</span>
+              <span class="chip-event" data-i18n="ev_mandap_short">Mandap</span>
+            </a>
+            <a href="#events" class="date-chip date-chip--main">
+              <span class="chip-date" data-i18n="date_10_march">10 March</span>
+              <span class="chip-event" data-i18n="ev_wedding_short">Wedding</span>
+            </a>
+            <a href="#events" class="date-chip">
+              <span class="chip-date" data-i18n="date_11_march">11 March</span>
+              <span class="chip-event" data-i18n="ev_vidaai_short">Bhegi Palake</span>
+            </a>
+          </div>
+
+          <!-- Countdown Timer -->
+          <div class="countdown-wrapper" aria-label="Countdown to the Wedding">
+            <p class="countdown-heading" id="countdown-heading">Counting down to the Auspicious Day (10 March)</p>
+            <div class="countdown-grid" id="countdown">
+              <div class="count-box">
+                <span class="count-num" id="cd-days">00</span>
+                <span class="count-label" data-i18n="cd_days">Days</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cd-hours">00</span>
+                <span class="count-label" data-i18n="cd_hours">Hours</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cd-minutes">00</span>
+                <span class="count-label" data-i18n="cd_minutes">Minutes</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cd-seconds">00</span>
+                <span class="count-label" data-i18n="cd_seconds">Seconds</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#events" class="btn-gold" data-i18n="btn_explore_events">Explore Events</a>
+            <button id="download-ics-btn" class="btn-outline-gold" type="button" data-i18n="btn_save_calendar">Save Date to Calendar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span data-i18n="scroll_hint">Scroll for Shubh Karyakram</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- BRIDE & GROOM / FAMILIES SECTION (Ivory Parchment Jharokha Arches) -->
+    <section id="couple" class="section couple-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="couple_kicker">Shubh Parivaar</span>
+          <h2 class="section-title" data-i18n="couple_title">The Bride &amp; The Groom</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>❖</span></div>
+          <p class="section-subtitle" data-i18n="couple_subtitle">
+            Two souls, two cherished families, uniting in sacred harmony with the blessings of elders.
+          </p>
+        </div>
+
+        <div class="couple-grid">
+          <!-- Bride Ivory Parchment Arch -->
+          <article class="jharokha-card ivory-parchment reveal-left">
+            <div class="arch-inner-border">
+              <div class="avatar-crest">
+                <svg viewBox="0 0 100 100" class="crest-svg" aria-hidden="true">
+                  <circle cx="50" cy="50" r="45" fill="rgba(16,51,41,0.08)" stroke="#b88928" stroke-width="2" />
+                  <circle cx="50" cy="50" r="39" fill="none" stroke="rgba(184,137,40,0.45)" stroke-width="1" stroke-dasharray="3 3" />
+                  <text x="50" y="61" text-anchor="middle" fill="#0f3429" font-family="'Great Vibes', cursive" font-size="38">N</text>
+                </svg>
+                <span class="role-badge" data-i18n="bride_badge">सौ. कां. वधू • The Bride</span>
+              </div>
+
+              <h3 class="person-name" data-i18n="bride_full">Naina Sharma</h3>
+
+              <div class="family-details">
+                <div class="detail-row">
+                  <span class="detail-label" data-i18n="daughter_of">Daughter of</span>
+                  <p class="detail-value">
+                    <strong data-i18n="bride_father">Shri Gajendra Dutt Sharma</strong><br />
+                    &amp; <strong data-i18n="bride_mother">Smt. Manju Devi</strong>
+                  </p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label" data-i18n="granddaughter_of">Granddaughter of</span>
+                  <p class="detail-value">
+                    <strong data-i18n="bride_gf">Late Shri Jai Kaishor Sharma</strong><br />
+                    &amp; <strong data-i18n="bride_gm">Late Shrimati Santi Devi</strong>
+                  </p>
+                </div>
+                <div class="detail-row address-row">
+                  <span class="detail-label" data-i18n="residence_label">Residence</span>
+                  <p class="detail-value" data-i18n="bride_address">15 Bn PAC, Tajganj, Agra</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Center Royal Couple Medallion -->
+          <div class="sacred-union-center reveal-up" aria-hidden="true">
+            <div class="couple-medallion-frame">
+              <img src="images/couple-royal-illustration.jpg" alt="" class="couple-medallion-img" />
+            </div>
+            <p class="union-caption" data-i18n="forever_together">Forever Together</p>
+          </div>
+
+          <!-- Groom Ivory Parchment Arch -->
+          <article class="jharokha-card ivory-parchment reveal-right">
+            <div class="arch-inner-border">
+              <div class="avatar-crest">
+                <svg viewBox="0 0 100 100" class="crest-svg" aria-hidden="true">
+                  <circle cx="50" cy="50" r="45" fill="rgba(16,51,41,0.08)" stroke="#b88928" stroke-width="2" />
+                  <circle cx="50" cy="50" r="39" fill="none" stroke="rgba(184,137,40,0.45)" stroke-width="1" stroke-dasharray="3 3" />
+                  <text x="50" y="61" text-anchor="middle" fill="#0f3429" font-family="'Great Vibes', cursive" font-size="38">D</text>
+                </svg>
+                <span class="role-badge" data-i18n="groom_badge">चि. वर • The Groom</span>
+              </div>
+
+              <h3 class="person-name" data-i18n="groom_full">Deepak Sharma</h3>
+
+              <div class="family-details">
+                <div class="detail-row">
+                  <span class="detail-label" data-i18n="son_of">Son of</span>
+                  <p class="detail-value">
+                    <strong data-i18n="groom_father">Shri Grish Sharma</strong><br />
+                    &amp; <strong data-i18n="groom_mother">Shrimati Sunita Sharma</strong>
+                  </p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label" data-i18n="grandson_of">Grandson of</span>
+                  <p class="detail-value">
+                    <strong data-i18n="groom_gf">Late Shri Ramji Lal Sharma</strong><br />
+                    &amp; <strong data-i18n="groom_gm">Late Shrimati Kiran Devi</strong>
+                  </p>
+                </div>
+                <div class="detail-row address-row">
+                  <span class="detail-label" data-i18n="residence_label">Residence</span>
+                  <p class="detail-value" data-i18n="groom_address">Village Shyora, Post Beswan, Aligarh</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D ROYAL WEDDING SHOWCASE GALLERY -->
+    <section id="gallery" class="section gallery-section">
+      <div id="gallery-ambient-bg" class="gallery-ambient-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="gallery_kicker">Shahi Jhalakiyan</span>
+          <h2 class="section-title" data-i18n="gallery_title">Royal Wedding Glimpses</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>❖</span></div>
+          <p class="section-subtitle" data-i18n="gallery_subtitle">
+            Tap any card or glide through our sacred celebrations in 3D royal view.
+          </p>
+        </div>
+
+        <div class="coverflow-wrapper reveal-up">
+          <button type="button" id="cf-prev" class="cf-arrow cf-prev" aria-label="Previous artwork">&#8249;</button>
+
+          <div class="coverflow-stage" id="coverflow-stage" aria-roledescription="carousel">
+            <figure class="cf-card" data-index="0" data-i18n-title="gal_0_title" data-i18n-desc="gal_0_desc">
+              <div class="cf-arch-frame">
+                <img src="images/radha-krishna.jpg" alt="Shri Radha Krishna Ji Divine Blessings" />
+                <span class="cf-badge" data-i18n="gal_0_tag">आशीर्वाद</span>
+              </div>
+            </figure>
+
+            <figure class="cf-card" data-index="1" data-i18n-title="gal_1_title" data-i18n-desc="gal_1_desc">
+              <div class="cf-arch-frame">
+                <img src="images/couple-royal-illustration.jpg" alt="Royal Bride and Groom" />
+                <span class="cf-badge" data-i18n="gal_1_tag">वर-वधू</span>
+              </div>
+            </figure>
+
+            <figure class="cf-card" data-index="2" data-i18n-title="gal_2_title" data-i18n-desc="gal_2_desc">
+              <div class="cf-arch-frame">
+                <img src="images/haldi-mehendi-art.jpg" alt="Haldi and Mehendi Celebration" />
+                <span class="cf-badge" data-i18n="gal_2_tag">8 मार्च</span>
+              </div>
+            </figure>
+
+            <figure class="cf-card" data-index="3" data-i18n-title="gal_3_title" data-i18n-desc="gal_3_desc">
+              <div class="cf-arch-frame">
+                <img src="images/royal-mandap-bg.jpg" alt="Royal Mandap Twilight" />
+                <span class="cf-badge" data-i18n="gal_3_tag">9 मार्च</span>
+              </div>
+            </figure>
+
+            <figure class="cf-card" data-index="4" data-i18n-title="gal_4_title" data-i18n-desc="gal_4_desc">
+              <div class="cf-arch-frame">
+                <img src="images/vivah-pheras-art.jpg" alt="Shubh Vivah Saat Phere Sacred Fire" />
+                <span class="cf-badge" data-i18n="gal_4_tag">10 मार्च</span>
+              </div>
+            </figure>
+          </div>
+
+          <button type="button" id="cf-next" class="cf-arrow cf-next" aria-label="Next artwork">&#8250;</button>
+        </div>
+
+        <div class="cf-caption-bar reveal-up">
+          <h3 id="cf-active-title" class="cf-active-title"></h3>
+          <p id="cf-active-desc" class="cf-active-desc"></p>
+          <div class="cf-dots" id="cf-dots" aria-label="Select gallery slide"></div>
+          <p class="cf-zoom-hint" data-i18n="gal_zoom_hint">Tap active card to view fullscreen ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEDDING EVENTS TIMELINE -->
+    <section id="events" class="section events-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="events_kicker">Shubh Karyakram</span>
+          <h2 class="section-title" data-i18n="events_title">Wedding Celebrations</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>❖</span></div>
+          <p class="section-subtitle" data-i18n="events_subtitle">
+            Every ritual is a celebration of love, tradition, and togetherness. Your gracious presence will multiply our joy.
+          </p>
+        </div>
+
+        <!-- Mobile-Only Interactive Ceremony Date Switcher -->
+        <div class="mobile-events-controls" aria-label="Jump to wedding ceremony date">
+          <div class="mobile-event-tabs" id="mobile-event-tabs">
+            <button type="button" class="m-tab active" data-index="0"><span data-i18n="tab_6_mar">6 Mar</span><small data-i18n="ev_lagun_short">Lagun</small></button>
+            <button type="button" class="m-tab" data-index="1"><span data-i18n="tab_8_mar">8 Mar</span><small data-i18n="ev_haldi_tab">Haldi</small></button>
+            <button type="button" class="m-tab" data-index="2"><span data-i18n="tab_9_mar">9 Mar</span><small data-i18n="ev_mandap_short">Mandap</small></button>
+            <button type="button" class="m-tab" data-index="3"><span data-i18n="tab_10_mar">10 Mar</span><small data-i18n="ev_wedding_short">Wedding</small></button>
+            <button type="button" class="m-tab" data-index="4"><span data-i18n="tab_11_mar">11 Mar</span><small data-i18n="ev_vidaai_tab">Vidaai</small></button>
+          </div>
+          <p class="mobile-swipe-hint" data-i18n="swipe_hint">← Swipe ceremony cards or tap a date →</p>
+        </div>
+
+        <div class="timeline" id="events-timeline">
+          <!-- Event 1: 6 March Lagun -->
+          <article class="timeline-item reveal-up" data-theme="royal">
+            <div class="timeline-marker">
+              <span class="marker-date">6<small data-i18n="mar_short">MAR</small></span>
+            </div>
+            <div class="event-card ivory-card">
+              <div class="event-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 10h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" />
+                  <path d="M16 18h14M16 24h14M16 30h9" />
+                  <circle cx="32" cy="30" r="3" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="event-body">
+                <div class="event-meta">
+                  <span class="event-date-tag" data-i18n="date_6_march">6 March</span>
+                  <span class="event-hindi">लगन समारोह</span>
+                </div>
+                <h3 class="event-title" data-i18n="ev1_title">Lagun Ceremony</h3>
+                <p class="event-desc" data-i18n="ev1_desc">
+                  The auspicious beginning of our wedding festivities — exchanging the sacred Lagun Patrika, gifts, tilak, and blessings between both families.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 2: 8 March Haldi & Mehendi -->
+          <article class="timeline-item reveal-up" data-theme="haldi">
+            <div class="timeline-marker">
+              <span class="marker-date">8<small data-i18n="mar_short">MAR</small></span>
+            </div>
+            <div class="event-card ivory-card">
+              <div class="event-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <circle cx="24" cy="24" r="5" fill="currentColor" />
+                  <path d="M24 8c3 5 3 9 0 11-3-2-3-6 0-11zM24 40c3-5 3-9 0-11-3 2-3 6 0 11zM8 24c5-3 9-3 11 0-2 3-6 3-11 0zM40 24c-5-3-9-3-11 0 2 3 6 3 11 0z" />
+                  <path d="M13 13c5 1 8 4 8 8-4 0-7-3-8-8zM35 35c-5-1-8-4-8-8 4 0 7 3 8 8zM35 13c-1 5-4 8-8 8 0-4 3-7 8-8zM13 35c1-5 4-8 8-8 0 4-3 7-8 8z" />
+                </svg>
+              </div>
+              <div class="event-body">
+                <div class="event-meta">
+                  <span class="event-date-tag" data-i18n="date_8_march">8 March</span>
+                  <span class="event-hindi">हल्दी एवं मेहंदी</span>
+                </div>
+                <h3 class="event-title" data-i18n="ev2_title">Haldi &amp; Mehendi</h3>
+                <p class="event-desc" data-i18n="ev2_desc">
+                  A radiant celebration drenched in golden turmeric glow, fragrant henna artistry, joyful folk melodies, and vibrant colors of love.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 3: 9 March Mandap -->
+          <article class="timeline-item reveal-up" data-theme="mandap">
+            <div class="timeline-marker">
+              <span class="marker-date">9<small data-i18n="mar_short">MAR</small></span>
+            </div>
+            <div class="event-card ivory-card">
+              <div class="event-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M10 30c0 6 6 10 14 10s14-4 14-10H10z" />
+                  <path d="M24 10c4 5 5 10 0 14-5-4-4-9 0-14z" fill="currentColor" opacity="0.85" />
+                  <path d="M16 30v-4M32 30v-4" />
+                </svg>
+              </div>
+              <div class="event-body">
+                <div class="event-meta">
+                  <span class="event-date-tag" data-i18n="date_9_march">9 March</span>
+                  <span class="event-hindi">मंडप पूजन</span>
+                </div>
+                <h3 class="event-title" data-i18n="ev3_title">Mandap Ceremony</h3>
+                <p class="event-desc" data-i18n="ev3_desc">
+                  Sacred Mandap Sthapana, Vedic prayers, traditional rituals, and evening celebrations beneath marigold canopies and glowing diyas.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 4: 10 March Wedding -->
+          <article class="timeline-item featured-event reveal-up" data-theme="wedding">
+            <div class="timeline-marker featured-marker">
+              <span class="marker-date">10<small data-i18n="mar_short">MAR</small></span>
+            </div>
+            <div class="event-card ivory-card featured-card">
+              <div class="featured-ribbon" data-i18n="featured_ribbon">Auspicious Wedding Day</div>
+              <div class="event-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M15 36h18M18 36c0-5 3-10 6-14 3 4 6 9 6 14" />
+                  <path d="M24 10c3 4 4 8 0 11-4-3-3-7 0-11z" fill="currentColor" />
+                  <circle cx="14" cy="18" r="2.5" /><circle cx="34" cy="18" r="2.5" />
+                </svg>
+              </div>
+              <div class="event-body">
+                <div class="event-meta">
+                  <span class="event-date-tag" data-i18n="date_10_march">10 March</span>
+                  <span class="event-hindi">शुभ विवाह</span>
+                </div>
+                <h3 class="event-title" data-i18n="ev4_title">The Royal Wedding</h3>
+                <p class="event-desc" data-i18n="ev4_desc">
+                  Baraat Swagat, enchanting Jaimala, Kanyadaan, and the sacred Saat Phere as Naina &amp; Deepak promise a lifetime of togetherness.
+                </p>
+                <p class="event-venue-line">
+                  <span data-i18n="ev4_venue_prefix">📍 Laaj Garden • 15 Bn PAC, Tajganj, Agra •</span>
+                  <a href="#garden-location" class="inline-garden-link" data-i18n="ev4_garden_link">Laaj Garden Map &amp; QR &rarr;</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 5: 11 March Bhegi Palake -->
+          <article class="timeline-item reveal-up" data-theme="vidaai">
+            <div class="timeline-marker">
+              <span class="marker-date">11<small data-i18n="mar_short">MAR</small></span>
+            </div>
+            <div class="event-card ivory-card">
+              <div class="event-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M24 12c4 6 4 14 0 20-4-6-4-14 0-20z" />
+                  <path d="M24 32c-7-2-12-8-12-14 5 1 9 6 12 14zM24 32c7-2 12-8 12-14-5 1-9 6-12 14z" />
+                  <path d="M14 38h20" />
+                </svg>
+              </div>
+              <div class="event-body">
+                <div class="event-meta">
+                  <span class="event-date-tag" data-i18n="date_11_march">11 March</span>
+                  <span class="event-hindi">भीगी पलकें (विदाई)</span>
+                </div>
+                <h3 class="event-title" data-i18n="ev5_title">Bhegi Palake</h3>
+                <p class="event-desc" data-i18n="ev5_desc">
+                  A heartfelt farewell filled with blessings, warm tears, and lifelong prayers as the bride begins her new chapter with love.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUES & ADDRESSES -->
+    <section id="venues" class="section venues-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="venues_kicker">Venue &amp; Family Residences</span>
+          <h2 class="section-title" data-i18n="venues_title">Where We Gather</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>❖</span></div>
+        </div>
+
+        <div class="venues-grid">
+          <!-- Featured Wedding Garden Location + Scannable QR Barcode -->
+          <article id="garden-location" class="venue-card venue-card--garden ivory-card reveal-up">
+            <div class="garden-info">
+              <div class="venue-badge" data-i18n="garden_badge">Shubh Vivah Destination • 10 March</div>
+              <h3 data-i18n="garden_title">Laaj Garden</h3>
+              <p class="venue-address" data-i18n="garden_subtitle">Laaj Garden • Wedding Venue</p>
+              <p class="venue-note" data-i18n="garden_note">
+                Scan the QR barcode with your phone camera or tap below for turn-by-turn Google Maps directions to Laaj Garden.
+              </p>
+              <p class="garden-url-text">
+                <span data-i18n="map_link_label">Map Link:</span>
+                <a href="https://share.google/5sEbpS3nL5nE9DMcY" target="_blank" rel="noopener noreferrer">
+                  https://share.google/5sEbpS3nL5nE9DMcY
+                </a>
+              </p>
+              <div class="garden-actions">
+                <a
+                  class="btn-map"
+                  href="https://share.google/5sEbpS3nL5nE9DMcY"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="btn_open_garden_map"
+                >
+                  Open Laaj Garden in Google Maps &rarr;
+                </a>
+                <button id="download-qr-btn" class="btn-outline-emerald" type="button" data-i18n="btn_download_qr">
+                  Download QR Barcode ⬇
+                </button>
+              </div>
+            </div>
+
+            <div class="garden-qr-box">
+              <div class="qr-frame">
+                <canvas
+                  id="garden-qr-canvas"
+                  width="264"
+                  height="264"
+                  aria-label="QR Code for Laaj Garden Google Maps location"
+                ></canvas>
+              </div>
+              <span class="qr-caption" data-i18n="qr_caption">Scan Barcode for Laaj Garden</span>
+            </div>
+          </article>
+
+          <div class="venue-card ivory-card reveal-left">
+            <div class="venue-badge" data-i18n="agra_badge">Bride's Side &amp; Wedding Destination</div>
+            <h3 data-i18n="agra_title">Agra Residence</h3>
+            <p class="venue-address" data-i18n="bride_address">15 Bn PAC, Tajganj, Agra</p>
+            <p class="venue-note" data-i18n="agra_host">
+              Host: Shri Gajendra Dutt Sharma &amp; Smt. Manju Devi
+            </p>
+            <a
+              class="btn-map"
+              href="https://www.google.com/maps/search/?api=1&query=15+Bn+PAC+Tajganj+Agra"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="btn_open_map"
+            >
+              Open in Google Maps &rarr;
+            </a>
+          </div>
+
+          <div class="venue-card ivory-card reveal-right">
+            <div class="venue-badge" data-i18n="aligarh_badge">Groom's Family Residence</div>
+            <h3 data-i18n="aligarh_title">Aligarh Residence</h3>
+            <p class="venue-address" data-i18n="groom_address">Village Shyora, Post Beswan, Aligarh</p>
+            <p class="venue-note" data-i18n="aligarh_host">
+              Host: Shri Grish Sharma &amp; Shrimati Sunita Sharma
+            </p>
+            <a
+              class="btn-map"
+              href="https://www.google.com/maps/search/?api=1&query=Shyora+Beswan+Aligarh"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="btn_open_map"
+            >
+              Open in Google Maps &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEND YOUR BLESSINGS & WALL OF BLESSINGS -->
+    <section id="blessings" class="section blessings-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker" data-i18n="blessings_kicker">Ashirwad &amp; Wishes</span>
+          <h2 class="section-title" data-i18n="blessings_title">Send Your Blessings</h2>
+          <div class="ornament-divider" aria-hidden="true"><span>❖</span></div>
+          <p class="section-subtitle" data-i18n="blessings_subtitle">
+            Shower your love, prayers, and heartfelt wishes upon Naina &amp; Deepak as they begin their new journey together.
+          </p>
+        </div>
+
+        <div class="blessings-layout">
+          <form id="blessing-form" class="blessing-form ivory-card reveal-left">
+            <div class="form-group">
+              <label for="guest-name" data-i18n="label_name">Your Name</label>
+              <input type="text" id="guest-name" placeholder="e.g., Ramesh Sharma & Family" data-i18n-placeholder="ph_name" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guest-side" data-i18n="label_guest_of">Guest Of</label>
+                <select id="guest-side">
+                  <option value="Bride's Side (Naina)" data-i18n="opt_bride_side">Bride's Side (Naina)</option>
+                  <option value="Groom's Side (Deepak)" data-i18n="opt_groom_side">Groom's Side (Deepak)</option>
+                  <option value="Both Families" data-i18n="opt_both">Both Families</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guest-count" data-i18n="label_guests_count">Number of Guests</label>
+                <input type="number" id="guest-count" min="1" max="20" value="2" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label data-i18n="label_events_attending">Events Attending</label>
+              <div class="checkbox-pills">
+                <label class="pill-check"><input type="checkbox" value="6 Mar Lagun" /><span data-i18n="chk_6">6 Mar Lagun</span></label>
+                <label class="pill-check"><input type="checkbox" value="8 Mar Haldi & Mehendi" /><span data-i18n="chk_8">8 Mar Haldi &amp; Mehendi</span></label>
+                <label class="pill-check"><input type="checkbox" value="9 Mar Mandap" /><span data-i18n="chk_9">9 Mar Mandap</span></label>
+                <label class="pill-check"><input type="checkbox" value="10 Mar Wedding" checked /><span data-i18n="chk_10">10 Mar Wedding</span></label>
+                <label class="pill-check"><input type="checkbox" value="11 Mar Bhegi Palake" /><span data-i18n="chk_11">11 Mar Bhegi Palake</span></label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="guest-blessing" data-i18n="label_message">Blessing / Message for the Couple</label>
+              <textarea id="guest-blessing" rows="3" placeholder="Wishing Naina & Deepak a lifetime of happiness..." data-i18n-placeholder="ph_message"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold full-width" data-i18n="btn_send_blessing">Send Blessings ✨</button>
+            <p id="blessing-feedback" class="blessing-feedback" aria-live="polite"></p>
+          </form>
+
+          <div class="blessings-board ivory-card reveal-right">
+            <h3 class="board-title" data-i18n="board_title">Wall of Blessings</h3>
+            <div id="blessings-list" class="blessings-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="royal-footer">
+    <div class="container">
+      <p class="footer-sanskrit">॥ सर्वे भवन्तु सुखिनः ॥</p>
+      <p class="footer-darshan">दर्शनाभिलाषी: समस्त शर्मा परिवार</p>
+      <h2 class="footer-names" data-i18n="couple_heart">Naina ❤ Deepak</h2>
+      <p class="footer-dates">
+        <span class="date-highlight-badge" data-i18n="chk_6">6 Mar Lagun</span>
+        <span class="date-highlight-badge" data-i18n="chk_8">8 Mar Haldi &amp; Mehendi</span>
+        <span class="date-highlight-badge" data-i18n="chk_9">9 Mar Mandap</span>
+        <span class="date-highlight-badge" data-i18n="chk_10">10 Mar Wedding</span>
+        <span class="date-highlight-badge" data-i18n="chk_11">11 Mar Bhegi Palake</span>
+      </p>
+      <p class="footer-meta" data-i18n="footer_meta">Laaj Garden • 15 Bn PAC, Tajganj, Agra • Village Shyora, Post Beswan, Aligarh</p>
+    </div>
+  </footer>
+
+  <!-- Mobile-Only App-Style Bottom Navigation Dock -->
+  <nav class="mobile-bottom-dock" id="mobile-dock" aria-label="Mobile Navigation">
+    <a href="#hero" class="dock-item active" data-section="hero">
+      <span class="dock-icon" aria-hidden="true">🏠</span>
+      <span class="dock-label" data-i18n="nav_home">Home</span>
+    </a>
+    <a href="#couple" class="dock-item" data-section="couple">
+      <span class="dock-icon" aria-hidden="true">💑</span>
+      <span class="dock-label" data-i18n="dock_couple">Couple</span>
+    </a>
+    <a href="#events" class="dock-item" data-section="events">
+      <span class="dock-icon" aria-hidden="true">📅</span>
+      <span class="dock-label" data-i18n="nav_events">Events</span>
+    </a>
+    <a href="#venues" class="dock-item" data-section="venues">
+      <span class="dock-icon" aria-hidden="true">📍</span>
+      <span class="dock-label" data-i18n="nav_venues">Venues</span>
+    </a>
+    <a href="#blessings" class="dock-item" data-section="blessings">
+      <span class="dock-icon" aria-hidden="true">🙏</span>
+      <span class="dock-label" data-i18n="nav_blessings">Blessings</span>
+    </a>
+  </nav>
+
+  <!-- Fullscreen Gallery Lightbox Modal -->
+  <div id="gallery-lightbox" class="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork Lightbox">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close fullscreen image">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Floating Indian Wedding Music Controller -->
+  <div id="audio-player" class="audio-player" aria-label="Wedding Music Player">
+    <button id="audio-toggle-btn" class="audio-toggle-btn" type="button" aria-label="Play or pause wedding music">
+      <span class="audio-icon" id="audio-icon">▶</span>
+      <span class="equalizer" id="equalizer" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </span>
+    </button>
+    <div class="audio-info">
+      <span class="audio-title" id="audio-title">Shehnai Mangalam</span>
+      <span class="audio-status" id="audio-status">Tap to play wedding tune</span>
+    </div>
+    <button id="audio-mute-btn" class="audio-mute-btn" type="button" aria-label="Mute or unmute" title="Mute / Unmute">
+      🔊
+    </button>
+  </div>
+
+  <!-- Background Audio File (located in audio/ folder) -->
+  <audio id="wedding-audio-el" loop preload="auto" src="audio/shehnai-mangalam.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
